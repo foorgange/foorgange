@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hi-dark-2.svg">
-    <img src="assets/hi-light-2.svg" alt="Hi, I'm foorgange" width="330" height="195">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hi-dark-3.svg">
+    <img src="assets/hi-light-3.svg" alt="Hi, I'm foorgange" width="330" height="195">
   </picture>
   &nbsp;&nbsp;
   <a href="https://github.com/stats-organization/github-stats-extended">
