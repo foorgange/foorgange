@@ -5,7 +5,7 @@
     .caret {
       animation:
         caret-move 1.36s steps(17) 0.27s both,
-        caret-blink 1.06s steps(1, end) 1.63s infinite;
+        caret-hide 0.01s linear 1.78s forwards;
     }
     .quote { opacity: 1; animation: quote-in 0.7s ease 1.86s both; }
     @keyframes ch-in { from { opacity: 0; } to { opacity: 1; } }
@@ -13,7 +13,7 @@
       from { transform: translateX(0); }
       to { transform: translateX(306px); }
     }
-    @keyframes caret-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes caret-hide { to { opacity: 0; } }
     @keyframes quote-in { from { opacity: 0; } to { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) {
       .ch, .quote { animation: none; }

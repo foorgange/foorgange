@@ -11,3 +11,7 @@
     </picture>
   </a>
 </p>
+
+<p align="center">
+  <img src="https://count.getloli.com/get/@foorgange?theme=gelbooru" alt="visitor count" height="64">
+</p>
